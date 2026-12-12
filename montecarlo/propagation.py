@@ -57,6 +57,13 @@ def propagate(
                 f"Unknown distribution: {distribution_type}"
             )
 
+        elif distribution_type == "uniform":
+            samples = rng.uniform(
+                distribution[1],
+                distribution[2],
+                size=n_samples
+            )
+
         sampled_inputs.append(samples)
 
     return np.asarray(f(*sampled_inputs))
