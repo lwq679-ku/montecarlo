@@ -52,16 +52,16 @@ def propagate(
                 replace=True
             )
 
-        else:
-            raise ValueError(
-                f"Unknown distribution: {distribution_type}"
-            )
-
         elif distribution_type == "uniform":
             samples = rng.uniform(
                 distribution[1],
                 distribution[2],
                 size=n_samples
+                    )
+
+        else:
+            raise ValueError(
+                f"Unknown distribution: {distribution_type}"
             )
 
         sampled_inputs.append(samples)
