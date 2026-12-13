@@ -9,20 +9,20 @@ def propagate(
     f: Callable[..., np.ndarray],
     n_samples: int
 ) -> np.ndarray:
-    """Propagate uncertain inputs through a function using Monte Carlo sampling.
+    """Propagate uncertain inputs with a function using Monte Carlo sampling.
 
     Args:
-        rng: Random number generator used for sampling.
-        inputs: List of tuples describing the input distributions
+        rng: Random number generator that is used for sampling.
+        inputs: A list of tuples that describe the input distributions
             and their parameters.
-        f: Function that evaluates the sampled inputs using NumPy arrays.
-        n_samples: Number of samples to generate for each input.
+        f: A function that evaluates the inputs using NumPy arrays.
+        n_samples: The number of samples that are generated for each input.
 
     Returns:
-        An array containing the propagated output values.
+        An array that contains the propagated output values.
 
     Raises:
-        ValueError: If an unsupported distribution type is given.
+        ValueError: If a distribution type that is not recognized is given.
     """
     sampled_inputs = []
 
